@@ -1,0 +1,1 @@
+Place the original, complete, unedited AI chat export(s) used for this assessment in this folder. Do not replace them with a summary. Follow the assessment's permitted redaction rules for credentials and personal information.
